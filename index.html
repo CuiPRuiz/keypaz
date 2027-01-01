@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerrajeria Key🌵Paz</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            width: 100%;
+            padding: 36px 20px 28px 20px;
+            box-sizing: border-box;
+            gap: 16px;
+        }
+
+        /* Logo Principal */
+        .logo-principal {
+            max-width: 440px;
+            width: 88%;
+            height: auto;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        /* Título principal de servicios */
+        .titulo-servicios {
+            font-size: 2.55rem;
+            font-weight: 900;
+            line-height: 1.06;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            text-align: center;
+            margin: 0;
+            color: #f2f2f2;
+        }
+
+        /* Eslogan sobrio */
+        .eslogan {
+            color: #d8d8d8;
+            font-size: 1.25rem;
+            font-weight: 300;
+            letter-spacing: 0.6px;
+            text-align: center;
+            margin: 2px 0 14px 0;
+            max-width: 520px;
+            line-height: 1.35;
+        }
+
+        /* Contenedor del control remoto interactivo */
+        .contenedor-control {
+            position: relative;
+            width: 245px;
+            height: auto;
+            margin: 4px 0 8px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            user-select: none;
+        }
+
+        .img-control {
+            width: 100%;
+            height: auto;
+            display: block;
+            pointer-events: none;
+            filter: drop-shadow(0 0 10px rgba(229, 9, 20, 0.35));
+            animation: resplandorRojo 2.5s infinite ease-in-out;
+        }
+
+        /* Zonas interactivas superpuestas en cada botón del control */
+        .btn-interactivo {
+            position: absolute;
+            left: 20%;
+            width: 60%;
+            background-color: rgba(229, 9, 20, 0);
+            border: none;
+            border-radius: 18px;
+            cursor: pointer;
+            outline: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+
+        /* Botón LLAMAR (zona superior) */
+        .btn-llamar {
+            top: 25.5%;
+            height: 21%;
+        }
+
+        /* Botón WHATSAPP (zona inferior) */
+        .btn-whatsapp {
+            top: 49.5%;
+            height: 21%;
+        }
+
+        .btn-interactivo:hover {
+            background-color: rgba(229, 9, 20, 0.14);
+        }
+
+        .btn-interactivo:active {
+            background-color: rgba(229, 9, 20, 0.28);
+            transform: scale(0.97);
+        }
+
+        /* Capa de parpadeo de luz neón ROJA sobre los botones */
+        .luz-parpadeo {
+            position: absolute;
+            left: 20%;
+            width: 60%;
+            height: 21%;
+            border-radius: 18px;
+            pointer-events: none;
+            box-shadow: inset 0 0 15px rgba(255, 23, 68, 0.65), 0 0 14px rgba(229, 9, 20, 0.5);
+            animation: parpadeoBotones 1.8s infinite ease-in-out;
+        }
+
+        .luz-llamar {
+            top: 25.5%;
+        }
+
+        .luz-whatsapp {
+            top: 49.5%;
+        }
+
+        .texto-ayuda {
+            color: #9e9e9e;
+            font-size: 0.92rem;
+            letter-spacing: 0.3px;
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        /* Animación de resplandor exterior ROJO */
+        @keyframes resplandorRojo {
+            0%, 100% { filter: drop-shadow(0 0 8px rgba(229, 9, 20, 0.25)); }
+            50% { filter: drop-shadow(0 0 22px rgba(255, 23, 68, 0.68)); }
+        }
+
+        /* Animación de parpadeo interior */
+        @keyframes parpadeoBotones {
+            0%, 100% { opacity: 0.18; }
+            50% { opacity: 0.92; }
+        }
+
+        @media (max-width: 600px) {
+            .titulo-servicios { font-size: 2rem; }
+            .eslogan { font-size: 1.08rem; }
+            .contenedor-control { width: 215px; }
+        }
+    </style>
+</head>
+<body>
+
+    <main>
+        <!-- Logo Principal -->
+        <img
+            src="img1.png"
+            onerror="if(!this.dataset.ext){this.dataset.ext='jpg';this.src='img1.jpg';}"
+            alt="Logo Cerrajeria KeyPaz"
+            class="logo-principal"
+        >
+
+        <!-- Encabezado de servicios -->
+        <h1 class="titulo-servicios">Cerrajería<br>Automotriz<br>y Tradicional</h1>
+
+        <!-- Eslogan sobrio -->
+        <p class="eslogan">Abrimos puertas, cerramos preocupaciones</p>
+
+        <!-- Contenedor del Control Remoto con enlaces interactivos -->
+        <div class="contenedor-control">
+            <img
+                src="control.png"
+                onerror="if(!this.dataset.ext){this.dataset.ext='jpg';this.src='control.jpg';}"
+                alt="Control Remoto KeyPaz"
+                class="img-control"
+            >
+
+            <!-- Capas de efecto de parpadeo rojo -->
+            <div class="luz-parpadeo luz-llamar"></div>
+            <div class="luz-parpadeo luz-whatsapp"></div>
+
+            <!-- Botón LLAMAR (Llama directo al 612 214 8441) -->
+            <a href="tel:+526122148441" class="btn-interactivo btn-llamar" title="Llamar a KeyPaz"></a>
+
+            <!-- Botón WHATSAPP (Abre directo WhatsApp con mensaje prellenado) -->
+            <a href="https://wa.me/526122148441?text=Hola%2C%20quisiera%20cotizar%20un%20servicio%20de%20cerrajer%C3%ADa%20con%20KeyPaz." target="_blank" rel="noopener noreferrer" class="btn-interactivo btn-whatsapp" title="Enviar WhatsApp a KeyPaz"></a>
+        </div>
+
+        <span class="texto-ayuda">Presiona LLAMAR para llamada directa o WHATSAPP para enviar mensaje</span>
+    </main>
+
+</body>
+</html>
